@@ -17,6 +17,8 @@
 import common
 import re
 
+import utils.transport
+import utils.session
 def FullOTA_InstallEnd(info):
   OTA_InstallEnd(info)
   return
